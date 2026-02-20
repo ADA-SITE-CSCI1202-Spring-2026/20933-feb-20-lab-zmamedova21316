@@ -56,7 +56,6 @@ public class MinandMax {
             arrayFromScanner[i] = scanner.nextInt();
         }
         scanner.close();
-
         System.out.println("Using Scanner input:");
         System.out.println("Minimum: " + findMinimum(arrayFromScanner));
         System.out.println("Maximum: " + findMaximum(arrayFromScanner));
